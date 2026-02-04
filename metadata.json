@@ -1,0 +1,7 @@
+{
+  "name": "SIÊU APP VIP PRO - STORY MASTER",
+  "description": "Hệ thống kiến tạo cốt truyện đa agent tối thượng. Tích hợp phân tích sâu, quản lý cấu trúc và viết sáng tạo tự động.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
